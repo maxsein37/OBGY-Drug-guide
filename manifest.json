@@ -1,0 +1,32 @@
+{
+ "name": "임신·수유 약물검색기",
+ "short_name": "약물검색기",
+ "description": "Briggs 10판 · Callen Table H-1 · 외용 스테로이드 역가 (암호화 개인용)",
+ "lang": "ko",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#FAF9F6",
+ "theme_color": "#0F6E78",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
